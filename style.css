@@ -1,0 +1,11 @@
+div{
+    background-color: white;
+    color: black;
+    height: 100%;
+    width: 100rem;
+}
+
+.trocarCor{
+color: aliceblue;
+background-color: black;
+}
